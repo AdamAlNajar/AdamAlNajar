@@ -8,9 +8,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/AdamAlNajar/Solidscape-Website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-solidscape-website-dark.svg"><img src="assets/project-solidscape-website-light.svg" width="49%" alt="Solidscape-Website"></picture></a>&nbsp;<a href="https://github.com/AdamAlNajar/Smart-Piggy-Bank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-smart-piggy-bank-dark.svg"><img src="assets/project-smart-piggy-bank-light.svg" width="49%" alt="Smart-Piggy-Bank"></picture></a>
+<a href="https://github.com/AdamAlNajar/ColaBattlegrounds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-colabattlegrounds-dark.svg"><img src="assets/project-colabattlegrounds-light.svg" width="49%" alt="ColaBattlegrounds"></picture></a>&nbsp;<a href="https://github.com/AdamAlNajar/cats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cats-dark.svg"><img src="assets/project-cats-light.svg" width="49%" alt="cats"></picture></a>
 
-<a href="https://github.com/AdamAlNajar/Zombie-Contracting-Games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zombie-contracting-games-dark.svg"><img src="assets/project-zombie-contracting-games-light.svg" width="49%" alt="Zombie-Contracting-Games"></picture></a>&nbsp;<a href="https://github.com/AdamAlNajar/Knives-Detector-Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-knives-detector-model-dark.svg"><img src="assets/project-knives-detector-model-light.svg" width="49%" alt="Knives-Detector-Model"></picture></a>
+<a href="https://github.com/AdamAlNajar/RFID-door-lock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rfid-door-lock-dark.svg"><img src="assets/project-rfid-door-lock-light.svg" width="49%" alt="RFID-door-lock"></picture></a>&nbsp;<a href="https://github.com/AdamAlNajar/Solidscape-Website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-solidscape-website-dark.svg"><img src="assets/project-solidscape-website-light.svg" width="49%" alt="Solidscape-Website"></picture></a>
+
+<a href="https://github.com/AdamAlNajar/Smart-Piggy-Bank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-smart-piggy-bank-dark.svg"><img src="assets/project-smart-piggy-bank-light.svg" width="49%" alt="Smart-Piggy-Bank"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

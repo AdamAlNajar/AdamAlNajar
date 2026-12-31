@@ -1,0 +1,348 @@
+{
+ "key": "8ac58710",
+ "stars": 10,
+ "contributions": 281,
+ "repos": 17,
+ "followers": 10,
+ "languages": [
+  [
+   "C#",
+   1738904
+  ],
+  [
+   "GDScript",
+   273500
+  ],
+  [
+   "ShaderLab",
+   179798
+  ],
+  [
+   "Rust",
+   72112
+  ],
+  [
+   "CSS",
+   47019
+  ],
+  [
+   "Haxe",
+   41398
+  ],
+  [
+   "HTML",
+   37818
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 2,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 31,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 5,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "ColaBattlegrounds",
+   "url": "https://github.com/AdamAlNajar/ColaBattlegrounds",
+   "text": "A shooter game that involves Cola and Pepsi",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "cats",
+   "url": "https://github.com/AdamAlNajar/cats",
+   "text": "A game about cats!",
+   "fork": false,
+   "stars": 1,
+   "language": "Haxe",
+   "topics": []
+  },
+  {
+   "name": "RFID-door-lock",
+   "url": "https://github.com/AdamAlNajar/RFID-door-lock",
+   "text": "Smart door lock made with RFID technonlogy and ESP32",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Solidscape-Website",
+   "url": "https://github.com/AdamAlNajar/Solidscape-Website",
+   "text": "CS UNIT 3 Project, Solidscape contracting",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Smart-Piggy-Bank",
+   "url": "https://github.com/AdamAlNajar/Smart-Piggy-Bank",
+   "text": "A piggy bank for users with multiple currencies in coins and cash to their name Powered by the Mighty ESP32",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Knives-Detector-Model",
+   "url": "https://github.com/AdamAlNajar/Knives-Detector-Model",
+   "text": "A Model trained to detect Knives and guns, For use by customs officers",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Smart-Piggy-Bank",
+   "url": "https://github.com/AdamAlNajar/Smart-Piggy-Bank",
+   "text": "A piggy bank for users with multiple currencies in coins and cash to their name Powered by the Mighty ESP32",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Solidscape-Website",
+   "url": "https://github.com/AdamAlNajar/Solidscape-Website",
+   "text": "CS UNIT 3 Project, Solidscape contracting",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "SMRoleplay",
+   "url": "https://github.com/AdamAlNajar/SMRoleplay",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "Zombie-Contracting-Games",
+   "url": "https://github.com/AdamAlNajar/Zombie-Contracting-Games",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "ColaBattlegrounds",
+   "url": "https://github.com/AdamAlNajar/ColaBattlegrounds",
+   "text": "A shooter game that involves Cola and Pepsi",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "RFID-door-lock",
+   "url": "https://github.com/AdamAlNajar/RFID-door-lock",
+   "text": "Smart door lock made with RFID technonlogy and ESP32",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "APaint",
+   "url": "https://github.com/AdamAlNajar/APaint",
+   "text": "A Drawing software made in java",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "cats",
+   "url": "https://github.com/AdamAlNajar/cats",
+   "text": "A game about cats!",
+   "fork": false,
+   "stars": 1,
+   "language": "Haxe",
+   "topics": []
+  },
+  {
+   "name": "AdamAlNajar",
+   "url": "https://github.com/AdamAlNajar/AdamAlNajar",
+   "text": "Abandoned projects, game updates, and experiments",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "register",
+   "url": "https://github.com/AdamAlNajar/register",
+   "text": "My own is-a-dev domain",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MYHWU-Unofficial",
+   "url": "https://github.com/AdamAlNajar/MYHWU-Unofficial",
+   "text": "A minimal, unofficial Heriot-Watt University portal.",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Lenovo-Legion-Y520-Hackintosh",
+   "url": "https://github.com/AdamAlNajar/Lenovo-Legion-Y520-Hackintosh",
+   "text": "My personal lenovo legion y520 opencore efi for sequioa, free for personal use",
+   "fork": false,
+   "stars": 0,
+   "language": "ASL",
+   "topics": []
+  },
+  {
+   "name": "KarlsonRipOff",
+   "url": "https://github.com/AdamAlNajar/KarlsonRipOff",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "TimeLock",
+   "url": "https://github.com/AdamAlNajar/TimeLock",
+   "text": "powerful Windows productivity tool that helps you stay focused by temporarily blocking distracting applications and hiding folders for a set duration. Perfect for Pomodoro sessions, studying, or deep work blocks.",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "adamalnajar.github.io",
+   "url": "https://github.com/AdamAlNajar/adamalnajar.github.io",
+   "text": "personal portfolio",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "HIRecorder",
+   "url": "https://github.com/AdamAlNajar/HIRecorder",
+   "text": "a Suite of recording tools in made in HTML - Javascript and CSS",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
