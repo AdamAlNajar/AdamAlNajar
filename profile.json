@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "login": "AdamAlNajar",
+  "seed": "#4285F4",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Adam Al Najar",
+    "subtitle": "I build pretty much anything you can think of...",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Dubai"
+      },
+      {
+        "icon": "school",
+        "label": "Heriot Watt Uni - Dubai Branch"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "CS Student and Developer"
+      },
+      {
+        "icon": "code",
+        "label": "Fullstack software engineer, IOT,  Embedded Systems"
+      },
+      {
+        "icon": "code",
+        "label": "Game Development and PCB Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:dotnet",
+            "label": "C#"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:haxe",
+            "label": "Haxe"
+          },
+          {
+            "icon": "brand:dart",
+            "label": "Dart"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:unity",
+            "label": "Unity Engine"
+          },
+          {
+            "icon": "brand:unrealengine",
+            "label": "Unreal Engine"
+          },
+          {
+            "icon": "brand:haxe",
+            "label": "HaxeFlixel"
+          },
+          {
+            "icon": "brand:godotengine",
+            "label": "Godot"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Ursina Engine"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:firebase",
+            "label": "Firebase"
+          },
+          {
+            "icon": "brand:pytorch",
+            "label": "Pytorch"
+          },
+          {
+            "icon": "brand:tensorflow",
+            "label": "Tensorflow"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:yolo",
+            "label": "Yolo ML"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://wa.me/971502710802"
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://https://www.youtube.com/@AdamAlNajar_OFF"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "adam.alnajar.10@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://adamalnajar.github.io/",
+        "style": "filled"
+      },
+      {
+        "icon": "work",
+        "label": "My workplace and what I do",
+        "url": "https://logitix-ae.com/",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
