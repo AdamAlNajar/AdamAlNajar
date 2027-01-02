@@ -1,7 +1,7 @@
 {
- "key": "1380e9ab",
+ "key": "40b60cc2",
  "stars": 10,
- "contributions": 290,
+ "contributions": 291,
  "repos": 17,
  "followers": 11,
  "languages": [
@@ -30,8 +30,8 @@
    41398
   ],
   [
-   "HTML",
-   37818
+   "JavaScript",
+   38668
   ]
  ],
  "days": [
@@ -138,13 +138,17 @@
    {
     "c": 7,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 7
  },
  "pins": [
